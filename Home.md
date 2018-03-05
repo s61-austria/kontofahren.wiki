@@ -1,4 +1,4 @@
-| [Home](/home) | [Handige links](/links) | [Infrastructuur](/infrastructuur) | [Testing](/testing) | [Gerealiseerde functionaliteiten](/gerealiseerde-functionaliteiten) |
+| [Home](https://github.com/s61-austria/kontofahren/wiki) | [Handige links](/links) | [Infrastructuur](/infrastructuur) | [Testing](/testing) | [Gerealiseerde functionaliteiten](/gerealiseerde-functionaliteiten) |
 | :-----------: | :---------------------: | :-------------------------------: | :------------------: | :----------------------------------------------------------------: |
 
 <h1>Introductie</h1>
@@ -15,7 +15,7 @@ Verder hebben we ervoor gekozen om via deze Wiki de verschillende producten te c
 
 <h2>Overige pagina's</h2>
 
-*  [Gerealiseerde functionaliteiten](https://github.com/s61-austria/kontofahren/wiki)
+*  [Gerealiseerde functionaliteiten]()
 *  [Infrastructuur](/infrastructuur)
 *  [Handige links](/links)
 *  [Testing](/testing)
