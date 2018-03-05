@@ -15,7 +15,7 @@ Verder hebben we ervoor gekozen om via deze Wiki de verschillende producten te c
 
 <h2>Overige pagina's</h2>
 
-*  [Gerealiseerde functionaliteiten](/gerealiseerde-functionaliteiten)
+*  [Gerealiseerde functionaliteiten](https://github.com/s61-austria/kontofahren/wiki)
 *  [Infrastructuur](/infrastructuur)
 *  [Handige links](/links)
 *  [Testing](/testing)
